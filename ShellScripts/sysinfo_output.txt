@@ -1,0 +1,22 @@
+==================================
+       SYSTEM INFORMATION
+==================================
+Name: Dev Anand
+Roll Number: 2601730247
+Date: Mon Dec  7 07:25:00 UTC 2026
+
+CPU Information:
+Model name:                              13th Gen Intel(R) Core(TM) i5-13450HX
+CPU(s):                                  16
+
+Memory Information:
+Total Memory: 7.6Gi
+Used Memory: 554Mi
+
+Top 3 CPU Processes:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  22208 12244 ?        Ss   06:47   0:02 /usr/lib/systemd/systemd --system --deserialize=52
+message+     152  0.0  0.0   9920  5640 ?        Ss   06:47   0:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root       10741  0.0  0.1 1756380 13660 ?       Ssl  07:19   0:00 /usr/libexec/wsl-pro-service
+
+Report generated successfully.
