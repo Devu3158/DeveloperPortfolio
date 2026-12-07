@@ -27,7 +27,7 @@ I am a first-year Computer Science student interested in programming, software d
 ## Connect With Me
 
 - GitHub: https://github.com/Devu3158
-- LinkedIn: ADD_YOUR_LINKEDIN_PROFILE_URL
+- LinkedIn: - LinkedIn: https://www.linkedin.com/in/dev-anand-770632432/
 
 ## Project Repository
 
